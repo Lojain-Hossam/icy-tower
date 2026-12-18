@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.exe
+
+# SFML library (download separately, see README)
+ConsoleApplication1/SFML-2.6.1/
